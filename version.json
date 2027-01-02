@@ -1,0 +1,12 @@
+{
+  "name": "1.8.3",
+  "code": 10803,
+  "date": "2027-01-02",
+  "notes": "One Dhan login for your laptop and phone, so they stop logging each other out (run supabase/dhan_share.sql once). NEXUS no longer keeps retrying after Dhan refuses the TOTP code (Dhan locks the login after 5 wrong codes), and logs in again when Dhan says Invalid Token. The cat fits the smallest laptop windows.",
+  "apk": "https://raw.githubusercontent.com/vskavathiya2254/nexus-bot-updates/main/NEXUS-BOT-1.8.3.apk",
+  "sha256": "c6c8141b03b24512265d5849b259bf5dbd34255ff492e24684e1b12290e4e29e",
+  "apk_bytes": 41552922,
+  "exe": "https://raw.githubusercontent.com/vskavathiya2254/nexus-bot-updates/main/NEXUS-BOT-Setup-1.8.3.exe",
+  "exe_sha256": "f4194b3a32ec0de8555e47b1b912c5801d68ebfb21db9b4b273f2688e46ba47f",
+  "exe_bytes": 16035251
+}
